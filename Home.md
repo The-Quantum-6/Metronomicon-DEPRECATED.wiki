@@ -5,6 +5,7 @@ It's divided into the several parts, outlining details about both the product as
 ## Process documentation
 - [Meeting logs](meeting_logs)
 - [Vision document](vision_document)
+- [Design prototypes](design_prototypes)
 - **TBA** [User stories](user_stories)
 - **TBA** [Use case diagrams](use_case_diagrams)
 - **TBA** [Domain model](domain_model)
