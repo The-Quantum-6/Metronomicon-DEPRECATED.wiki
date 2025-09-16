@@ -3,3 +3,5 @@
   - Chose idea
   - Wrote vision document
   - Elected core technologies
+- [16.09.2025](16.09.2025)
+  - Orient team on technology design choices
