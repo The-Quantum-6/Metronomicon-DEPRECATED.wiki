@@ -11,6 +11,7 @@ It's divided into the several parts, outlining details about both the product as
 - **TBA** [Use case diagrams](use_case_diagrams)
 - **TBA** [Domain model](domain_model)
 - **TBA** [Class diagram](class_diagram)
+- [Sprints](sprints)
 
 ## Product documentation
 **TBA**
