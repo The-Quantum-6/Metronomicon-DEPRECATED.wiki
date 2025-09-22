@@ -8,3 +8,4 @@ Backend:
 - Set up course table with general info
 - Set up endoint for all course names
 - Set up endpont for specific course info
+- Select ORM/query builder
