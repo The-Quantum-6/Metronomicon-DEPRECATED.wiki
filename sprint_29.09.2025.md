@@ -1,2 +1,2 @@
-- [Sprint backlog]sprint_29.09.2025_backlogrl)
+- [Sprint backlog](sprint_29.09.2025_backlogrl)
 - **TBA**[Retrospective](sprint_29.09.2025_backlog)
