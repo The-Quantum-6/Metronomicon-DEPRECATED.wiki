@@ -1,2 +1,2 @@
-- [Sprint backlog](url)
-- **TBA**[Retrospective](url)
+- [Sprint backlog]sprint_29.09.2025_backlogrl)
+- **TBA**[Retrospective](sprint_29.09.2025_backlog)
