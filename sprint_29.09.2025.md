@@ -1,2 +1,2 @@
-[Sprint backlog](url)
-[Retrospective](url)
+- [Sprint backlog](url)
+- **TBA**[Retrospective](url)
