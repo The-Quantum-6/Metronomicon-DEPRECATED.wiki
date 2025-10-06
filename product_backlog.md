@@ -16,6 +16,7 @@
 - [ ] Report faulty information
 - [ ] Login (user) system (feide)
 - [ ] Moderator role for suggested changes
+- [ ] Version kontroll for endringer av kurs sidene.
 - [ ] Admin status for managing moderators/content
 - [ ] View course page
 - [ ] File management for attachments
