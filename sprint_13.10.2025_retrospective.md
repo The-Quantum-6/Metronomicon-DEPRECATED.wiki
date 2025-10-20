@@ -1,4 +1,4 @@
-# Sprint 20.10.2025 retrospective
+# Sprint 13.10.2025 retrospective
 What went well:
 - We've implemented GitHubOICD.
 
